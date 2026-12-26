@@ -1,0 +1,45 @@
+{
+  "name": "imen-lassoued-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Academic portfolio of Imen Lassoued, with an editing dashboard (/admin). Content lives in Supabase.",
+  "scripts": {
+    "predev": "node scripts/fetch-content.mjs --mode development",
+    "dev": "astro dev --port 4322",
+    "prebuild": "node scripts/fetch-content.mjs --mode production",
+    "build": "astro build",
+    "preview": "astro preview --port 4322",
+    "deploy": "node scripts/deploy.mjs",
+    "db:start": "npx --yes supabase@3.7.0 start -x realtime,edge-runtime,logflare,vector,imgproxy,supavisor",
+    "db:stop": "npx --yes supabase@3.7.0 stop",
+    "db:reset": "npx --yes supabase@3.7.0 db reset",
+    "db:status": "npx --yes supabase@3.7.0 status",
+    "local:setup": "node scripts/local-setup.mjs",
+    "test:security": "node scripts/test-security.mjs",
+    "test:dashboard": "node scripts/test-dashboard.mjs"
+  },
+  "dependencies": {
+    "@astrojs/preact": "4.1.3",
+    "@fontsource-variable/alegreya": "5.3.1",
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
+    "@fontsource-variable/crimson-pro": "5.3.1",
+    "@fontsource-variable/eb-garamond": "5.3.1",
+    "@fontsource-variable/fraunces": "5.3.2",
+    "@fontsource-variable/ibm-plex-sans": "5.3.1",
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/lora": "5.3.1",
+    "@fontsource-variable/playfair-display": "5.3.1",
+    "@fontsource-variable/source-sans-3": "5.3.2",
+    "@fontsource-variable/source-serif-4": "5.3.2",
+    "@fontsource-variable/work-sans": "5.3.1",
+    "@fontsource/alegreya-sans": "5.3.1",
+    "@supabase/supabase-js": "2.120.1",
+    "astro": "5.18.2",
+    "fflate": "0.8.4",
+    "preact": "10.29.8"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

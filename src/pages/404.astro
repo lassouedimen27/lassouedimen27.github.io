@@ -1,0 +1,23 @@
+---
+// Shown by GitHub Pages for any unknown address under the site's folder.
+import '../styles/site.css';
+const home = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page introuvable</title>
+    <link rel="icon" href={`${home}favicon.svg`} />
+  </head>
+  <body>
+    <main class="wrap" style="min-height:70vh;display:grid;place-content:center;gap:16px;text-align:center">
+      <p class="eyebrow" style="justify-content:center">Erreur 404</p>
+      <h1 style="font-size:2.4rem">Cette page n'existe pas.</h1>
+      <p><a class="btn btn-primary" href={home}>Retour à l'accueil</a></p>
+    </main>
+  </body>
+</html>

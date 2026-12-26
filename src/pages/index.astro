@@ -1,0 +1,75 @@
+---
+// The public page. Its HTML is built from the content snapshot (instant display, works without the database);
+// in the browser, src/scripts/site.ts then shows any newer publication from Supabase.
+import '../styles/fonts';
+import '../styles/site.css';
+import { loadSnapshot } from '../lib/snapshot';
+import { normalize } from '../lib/defaults';
+import { headInfo, renderApp } from '../lib/render';
+import { themeCss } from '../lib/theme';
+
+const snap = loadSnapshot();
+const content = normalize(snap.data);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const ctx = { mediaBase: import.meta.env.SITE_MEDIA_BASE, assetBase: base, updatedAt: snap.updatedAt ?? undefined };
+const head = headInfo(content, ctx);
+const canonical = new URL(base, Astro.site).href;
+
+// Read by the browser script. "<" is escaped so no text can close the <script> element.
+const clientConfig = JSON.stringify({
+  supabaseUrl: import.meta.env.SITE_SUPABASE_URL,
+  anonKey: import.meta.env.SITE_SUPABASE_ANON_KEY,
+  mediaBase: import.meta.env.SITE_MEDIA_BASE,
+  assetBase: base,
+  revision: snap.revision,
+  updatedAt: snap.updatedAt,
+}).replace(/</g, '\\u003c');
+---
+
+<!doctype html>
+<html lang={head.lang} data-theme-mode={content.theme.mode}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{head.title}</title>
+    <meta name="description" content={head.description} />
+    {
+      /* "Hidden from search engines" is added by script, not written in the HTML: Google ignores later changes to a
+         page whose HTML says noindex, so allowing search engines in the dashboard would need a rebuild. */
+      content.settings.allowIndexing ? (
+        <meta name="robots" content={head.robots} />
+      ) : (
+        <script is:inline set:html={`(function(){var m=document.createElement('meta');m.name='robots';m.content='noindex, nofollow, noimageindex';document.head.appendChild(m);})();`} />
+      )
+    }
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={head.favicon || `${base}favicon.svg`} data-favicon />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content={head.title} />
+    <meta property="og:description" content={head.description} />
+    <meta property="og:url" content={canonical} />
+    {head.socialImage && <meta property="og:image" content={new URL(head.socialImage, canonical).href} />}
+    <meta name="twitter:card" content="summary" />
+    <style id="theme-css" set:html={themeCss(content.theme)}></style>
+    <script is:inline>
+      // Before the first paint: the visitor's light/dark choice, and a short fade-in while the latest
+      // publication is checked (never longer than 1.5 s; without JavaScript the page is shown at once).
+      (function () {
+        var d = document.documentElement;
+        try {
+          var t = localStorage.getItem('il-theme');
+          if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t);
+        } catch (e) {}
+        d.classList.add('is-pending');
+        setTimeout(function () { d.classList.remove('is-pending'); }, /[?&]preview=/.test(location.search) ? 4000 : 1500);
+      })();
+    </script>
+    <script type="application/json" id="site-config" set:html={clientConfig}></script>
+  </head>
+  <body>
+    <div id="app" set:html={renderApp(content, ctx)} />
+    <script>
+      import '../scripts/site';
+    </script>
+  </body>
+</html>

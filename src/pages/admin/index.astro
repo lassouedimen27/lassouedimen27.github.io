@@ -1,0 +1,31 @@
+---
+// The dashboard. Everything happens in the browser (Preact); the database rules decide what is allowed.
+import '../../styles/fonts';
+import '../../shared/admin.css';
+import Dashboard from '../../admin/Dashboard';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const config = {
+  supabaseUrl: import.meta.env.SITE_SUPABASE_URL,
+  anonKey: import.meta.env.SITE_SUPABASE_ANON_KEY,
+  mediaBase: import.meta.env.SITE_MEDIA_BASE,
+  base,
+  siteUrl: Astro.site?.href ?? '',
+};
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Tableau de bord</title>
+    <link rel="icon" href={`${base}favicon.svg`} />
+  </head>
+  <body class="admin-body">
+    <Dashboard client:only="preact" config={config} />
+    <noscript><p style="padding:2rem">Le tableau de bord a besoin de JavaScript.</p></noscript>
+  </body>
+</html>

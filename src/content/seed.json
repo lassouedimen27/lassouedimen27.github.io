@@ -1,0 +1,510 @@
+{
+  "schema": 1,
+  "settings": {
+    "lang": "fr",
+    "siteTitle": "Imen Lassoued - Maître assistante en informatique",
+    "description": "Imen Lassoued, maître assistante en informatique à l'Institut Supérieur d'Informatique (ISI) : recherche en vision par ordinateur, publications et enseignement.",
+    "allowIndexing": false,
+    "favicon": "",
+    "socialImage": "",
+    "footerText": "",
+    "showUpdated": true,
+    "formKey": ""
+  },
+  "profile": {
+    "name": "Imen Lassoued",
+    "title": "Maître assistante en informatique",
+    "affiliation": "Institut Supérieur d'Informatique (ISI)",
+    "affiliationUrl": "",
+    "location": "",
+    "photo": "asset:images/imen-lassoued-veil-400x400.webp",
+    "photoAlt": "Portrait d'Imen Lassoued",
+    "email": "imen.lassoued@isi.utm.tn",
+    "cv": "",
+    "links": []
+  },
+  "hero": {
+    "eyebrow": "Enseignante-chercheuse",
+    "intro": "Docteure en informatique de la Faculté des Sciences de Tunis, je mène des travaux en **vision par ordinateur**, en particulier sur la reconnaissance des actions humaines dans les vidéos, et j'enseigne la programmation et les systèmes informatiques depuis 2008.",
+    "showPhoto": true,
+    "showCv": true,
+    "showContact": true,
+    "showLinks": true,
+    "showAffiliation": true,
+    "showMotif": true,
+    "motifCaption": "Mon sujet de recherche, en image : suivre une personne image par image et reconnaître ce qu'elle fait."
+  },
+  "theme": {
+    "preset": "plaque",
+    "mode": "toggle",
+    "light": { "bg": "#f7f8f3", "surface": "#ffffff", "field": "#bbd536", "field2": "#eef1e7", "ink": "#1f1f1f", "muted": "#4c5247", "line": "#dde1d6", "accent": "#3e6614", "accentText": "#ffffff", "accent2": "#3d8b33" },
+    "dark": { "bg": "#0e140c", "surface": "#151d12", "field": "#1a2a11", "field2": "#131b10", "ink": "#eef0ea", "muted": "#a6ad9f", "line": "#2b3427", "accent": "#bbd536", "accentText": "#111a0d", "accent2": "#96bf0d" },
+    "headingFont": "fraunces",
+    "bodyFont": "ibm-plex-sans",
+    "baseSize": 18,
+    "radius": 4,
+    "width": 1180,
+    "headingWeight": 400
+  },
+  "labels": {},
+  "sections": [
+    {
+      "id": "a-propos",
+      "type": "about",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "À propos",
+      "eyebrow": "Profil",
+      "title": "À propos",
+      "intro": "",
+      "body": "Maître assistante à l'Institut Supérieur d'Informatique (ISI), je suis titulaire d'un **doctorat en informatique** de la Faculté des Sciences de Tunis (2017), préparé au laboratoire LIMTIC sous la direction du Pr Ezzeddine Zagrouba.\n\nMes travaux de thèse portent sur l'identification et la reconnaissance des actions humaines dans les vidéos à partir des formes, des silhouettes et des moments. Mon mastère de recherche, en systèmes intelligents en imagerie et vision artificielle, portait sur l'intégration de données multi-sources pour l'annotation sémantique de comptes rendus d'imagerie médicale.\n\nJ'enseigne depuis 2008 la programmation, les systèmes d'exploitation, les bases de données et le développement web, de la première année de licence au mastère, à l'ISI, à l'ISEFC et à l'ISSATK.",
+      "facts": [
+        { "_id": "fact-phd", "value": "2017", "label": "Doctorat en informatique, Faculté des Sciences de Tunis" },
+        { "_id": "fact-pubs", "value": "9", "label": "publications : 2 articles de revue et 7 communications" },
+        { "_id": "fact-inst", "value": "4", "label": "établissements d'enseignement supérieur (ISI, ISSTE, ISEFC, ISSATK)" }
+      ],
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "id": "recherche",
+      "type": "research",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "Recherche",
+      "eyebrow": "Travaux",
+      "title": "Recherche",
+      "intro": "Mes travaux se situent en vision par ordinateur et en analyse d'images, de la vidéo à l'imagerie médicale.",
+      "interestsTitle": "Axes de recherche",
+      "interests": [
+        "Vision par ordinateur",
+        "Reconnaissance des actions humaines",
+        "Segmentation de vidéos",
+        "Description de formes et moments orthogonaux",
+        "Imagerie médicale",
+        "Annotation sémantique et ontologies"
+      ],
+      "items": [
+        {
+          "_id": "proj-these",
+          "kind": "Thèse de doctorat",
+          "title": "Identification et reconnaissance des actions humaines dans les vidéos par les formes, les silhouettes et les moments",
+          "period": "Soutenue en février 2017",
+          "supervisor": "Pr Ezzeddine Zagrouba",
+          "place": "Faculté des Sciences de Tunis, laboratoire LIMTIC (ISI)",
+          "summary": "La reconnaissance et la segmentation automatique d'actions dans les vidéos sont un problème classique de la vision par ordinateur. Les vidéos réalistes contiennent plusieurs actions différentes, alors que la reconnaissance est généralement effectuée sur des séquences pré-segmentées ne contenant qu'une seule action.\n\n- **Détection des changements d'actions :** les descripteurs de poses des silhouettes, la corrélation croisée des matrices et la distance de Kullback-Leibler servent à détecter les changements d'actions, puis à segmenter les vidéos en séquences contenant chacune une seule action.\n- **Moments orthogonaux spatio-temporels :** les moments de Zernike, Tchebychev et Krawtchouk sont étendus au domaine spatio-temporel pour décrire la forme formée par les silhouettes, puis les vidéos sont classifiées par SVM ; les moments de Krawtchouk se sont révélés les plus efficaces.\n- **Formes des mouvements stables (MSS) :** une nouvelle primitive qui modélise l'évolution temporelle des parties du corps humain, utilisée avec un modèle de sac de mots pour classifier les actions.\n\nLes expérimentations ont été menées sur quatre ensembles de données : Weizmann, KTH, UFC et Hollywood.",
+          "keywords": ["Reconnaissance d'actions", "Segmentation de vidéos", "Silhouettes", "Moments orthogonaux", "SVM", "Sac de mots"],
+          "image": "",
+          "imageAlt": "",
+          "url": ""
+        },
+        {
+          "_id": "proj-mastere",
+          "kind": "Mastère de recherche",
+          "title": "Intégration des données multi-source pour l'annotation sémantique d'un rapport d'imagerie médicale",
+          "period": "Septembre 2009",
+          "supervisor": "Pr Ezzeddine Zagrouba",
+          "place": "ISI et INSAT",
+          "summary": "Ce travail porte sur l'annotation sémantique des comptes rendus d'imagerie médicale de type DICOM SR, à l'aide d'ontologies qui en garantissent l'aspect sémantique.\n\nUne étude approfondie du compte rendu d'imagerie médicale et des méthodes d'annotation sémantique fondées sur les ontologies (médicales ou non) a permis de classer ces méthodes selon les propriétés principales d'une approche d'annotation. Le système proposé offre une aide à l'utilisation de l'ontologie, avec une zone de recherche de ses éléments et un commentaire explicatif sur ses concepts et propriétés, ainsi qu'une base de données regroupant les comptes rendus et leurs annotations.",
+          "keywords": ["Imagerie médicale", "DICOM SR", "Annotation sémantique", "Ontologies"],
+          "image": "",
+          "imageAlt": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "publications",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "Publications",
+      "eyebrow": "Bibliographie",
+      "title": "Publications",
+      "intro": "",
+      "categories": ["Revues internationales", "Conférences internationales"],
+      "highlight": "I. Lassoued",
+      "showFilter": true,
+      "showSearch": true,
+      "numbered": false,
+      "sort": "year-desc",
+      "items": [
+        {
+          "_id": "pub-mtap-2017",
+          "category": "Revues internationales",
+          "year": "2017",
+          "authors": "I. Lassoued, E. Zagrouba",
+          "title": "Human actions recognition: an approach based on stable motion boundary fields",
+          "venue": "International Journal of Multimedia Tools and Applications (MTAP)",
+          "details": "",
+          "note": "",
+          "url": "https://doi.org/10.1007/s11042-017-5477-0",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-ijcars-2011",
+          "category": "Revues internationales",
+          "year": "2011",
+          "authors": "I. Lassoued, W. Barhoumi, E. Zagrouba",
+          "title": "Multi-source data integration for semantic annotation of medical imaging reports",
+          "venue": "International Journal of Computer Assisted Radiology and Surgery",
+          "details": "Suppl. 1, pp. 76-78",
+          "note": "",
+          "url": "",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-aiccsa-2016",
+          "category": "Conférences internationales",
+          "year": "2016",
+          "authors": "I. Lassoued, E. Zagrouba, Y. Chahir",
+          "title": "A new approach of action recognition based on Motion Stable Shape (MSS) features",
+          "venue": "International Conference of Computer Systems and Applications (AICCSA)",
+          "details": "pp. 1-8, Agadir, Maroc, 29 novembre 2016",
+          "note": "Classe C",
+          "url": "",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-intech-2012",
+          "category": "Conférences internationales",
+          "year": "2012",
+          "authors": "I. Lassoued, E. Zagrouba, Y. Chahir",
+          "title": "A new method using Moments correlation for action change detection in video",
+          "venue": "International Conference on Innovative Computing Technology (INTECH)",
+          "details": "pp. 174-178, Casablanca, Maroc, 18-20 septembre 2012",
+          "note": "",
+          "url": "",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-incos-2012",
+          "category": "Conférences internationales",
+          "year": "2012",
+          "authors": "M. Boutalib, I. Lassoued, E. Zagrouba",
+          "title": "Volumes' reconstruction: A comparative study between Spatio-temporal orthogonal moments",
+          "venue": "4th International Conference on Intelligent Networking and Collaborative Systems (INCoS)",
+          "details": "pp. 642-647, Bucarest, Roumanie, 19-21 septembre 2012",
+          "note": "",
+          "url": "",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-sitis-2011",
+          "category": "Conférences internationales",
+          "year": "2011",
+          "authors": "I. Lassoued, E. Zagrouba, Y. Chahir",
+          "title": "Video Action Classification: A New Approach combining Spatio-temporal Krawtchouk Moments and Laplacian Eigenmaps",
+          "venue": "7th International Conference on Signal Image Technology & Internet-Based Systems (SITIS)",
+          "details": "pp. 291-297, Dijon, France, novembre 2011",
+          "note": "",
+          "url": "",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-egc-2011",
+          "category": "Conférences internationales",
+          "year": "2011",
+          "authors": "I. Lassoued, E. Zagrouba, Y. Chahir",
+          "title": "Les Moments de Zernike spatio-temporels pour la description et la classification des actions dans les vidéos",
+          "venue": "2e édition de la Conférence Maghrébine d'Extraction et Gestion des Connaissances",
+          "details": "Tanger, Maroc, novembre 2011",
+          "note": "",
+          "url": "",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-fit-2011",
+          "category": "Conférences internationales",
+          "year": "2011",
+          "authors": "I. Lassoued, E. Zagrouba, Y. Chahir",
+          "title": "An Efficient Approach for Video Action Classification Based on 3D Zernike Moments",
+          "venue": "6th International Conference on Future Information Technology, Communications in Computer and Information Science",
+          "details": "vol. 185, pp. 196-205, Grèce, juin 2011",
+          "note": "",
+          "url": "",
+          "pdf": ""
+        },
+        {
+          "_id": "pub-wia-2010",
+          "category": "Conférences internationales",
+          "year": "2010",
+          "authors": "I. Lassoued, E. Zagrouba",
+          "title": "Intégration des données multi-source pour l'aide à l'annotation des comptes rendus d'imagerie médicale",
+          "venue": "Workshop en Informatique et Applications (WIA)",
+          "details": "pp. 51-56, Tozeur, Tunisie, février 2010",
+          "note": "Présentation orale",
+          "url": "",
+          "pdf": ""
+        }
+      ]
+    },
+    {
+      "id": "enseignement",
+      "type": "teaching",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "Enseignement",
+      "eyebrow": "Pédagogie",
+      "title": "Enseignement",
+      "intro": "Cours, travaux dirigés (TD) et travaux pratiques (TP) assurés depuis 2008.",
+      "groups": [
+        {
+          "_id": "group-isi",
+          "institution": "Institut Supérieur d'Informatique (ISI)",
+          "period": "",
+          "url": "",
+          "courses": [
+            { "_id": "c-isi-python", "name": "Programmation Python", "years": "2019-2021", "formats": ["Cours"], "level": "1CS" },
+            { "_id": "c-isi-sysres", "name": "Programmation systèmes et réseaux", "years": "2021-2022", "formats": ["Cours"], "level": "Mastère MP2L" },
+            { "_id": "c-isi-ihm", "name": "Interface homme-machine", "years": "2019-2020", "formats": ["Cours"], "level": "L3 SI" },
+            { "_id": "c-isi-web", "name": "Développement web avancé", "years": "2020-2022", "formats": ["Cours"], "level": "2 ING IDL" },
+            { "_id": "c-isi-se", "name": "Systèmes d'exploitation", "years": "2019-2022 et 2008-2009", "formats": ["Cours", "TD", "TP"], "level": "L1 ARS" },
+            { "_id": "c-isi-sea", "name": "Systèmes d'exploitation avancés", "years": "2010-2012", "formats": ["TD", "TP"], "level": "1re année ingénieur" },
+            { "_id": "c-isi-poo", "name": "Programmation orientée objet", "years": "2008-2009", "formats": ["TD", "TP"], "level": "L1 SE" }
+          ]
+        },
+        {
+          "_id": "group-isefc",
+          "institution": "Institut Supérieur de l'Éducation et de la Formation Continue (ISEFC)",
+          "period": "",
+          "url": "",
+          "courses": [
+            { "_id": "c-isefc-python", "name": "Programmation Python", "years": "2017-2019", "formats": ["Cours", "TD"], "level": "1re année Licence Informatique" },
+            { "_id": "c-isefc-logique", "name": "Systèmes logiques", "years": "2016-2017 et 2017-2018", "formats": ["Cours", "TD"], "level": "1re année Licence Informatique" },
+            { "_id": "c-isefc-se1", "name": "Systèmes d'exploitation I", "years": "2016-2017 et 2017-2018", "formats": ["Cours", "TD", "TP"], "level": "1re année Licence Informatique" },
+            { "_id": "c-isefc-bd", "name": "Bases de données", "years": "2016-2017", "formats": ["Cours", "TD", "TP"], "level": "1re année Licence Informatique" }
+          ]
+        },
+        {
+          "_id": "group-issatk",
+          "institution": "Institut Supérieur des Sciences Appliquées et des Technologies de Kasserine (ISSATK)",
+          "period": "",
+          "url": "",
+          "courses": [
+            { "_id": "c-issatk-fmm", "name": "Fondement de multimédia", "years": "2014-2016", "formats": ["Cours"], "level": "1re année Licence fondamentale IMM" },
+            { "_id": "c-issatk-pmm", "name": "Programmation multimédia", "years": "2014-2015", "formats": ["Cours", "TD"], "level": "2e année Licence informatique industrielle" },
+            { "_id": "c-issatk-bd", "name": "Bases de données", "years": "2012-2015", "formats": ["Cours", "TD"], "level": "1re année Licence Électromécanique et STIC" },
+            { "_id": "c-issatk-se1", "name": "Systèmes d'exploitation I", "years": "2012-2016", "formats": ["Cours", "TD", "TP"], "level": "1re année Licence Électromécanique et STIC" },
+            { "_id": "c-issatk-se2", "name": "Systèmes d'exploitation II", "years": "2015-2016", "formats": ["Cours", "TD", "TP"], "level": "1re année Licence fondamentale IMM" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parcours",
+      "type": "entries",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "Parcours",
+      "eyebrow": "Carrière",
+      "title": "Parcours professionnel",
+      "intro": "",
+      "layout": "timeline",
+      "items": [
+        { "_id": "exp-isi-ma", "period": "2019 - 2022", "title": "Maître assistante", "org": "Institut Supérieur d'Informatique (ISI)", "place": "", "details": "", "url": "" },
+        { "_id": "exp-isste", "period": "2018 - 2019", "title": "Maître assistante", "org": "Institut Supérieur des Sciences et Technologies de l'Environnement (ISSTE)", "place": "", "details": "", "url": "" },
+        { "_id": "exp-isefc", "period": "2016 - 2017", "title": "Assistante", "org": "Institut Supérieur de l'Éducation et de la Formation Continue (ISEFC)", "place": "", "details": "", "url": "" },
+        { "_id": "exp-issatk", "period": "2012 - 2016", "title": "Assistante", "org": "Institut Supérieur des Sciences Appliquées et des Technologies de Kasserine (ISSATK)", "place": "", "details": "", "url": "" },
+        { "_id": "exp-isi-ac", "period": "2009 - 2012", "title": "Assistante contractuelle", "org": "Institut Supérieur d'Informatique (ISI)", "place": "", "details": "", "url": "" },
+        { "_id": "exp-isi-ec", "period": "2008 - 2009", "title": "Étudiante chercheuse", "org": "Institut Supérieur d'Informatique (ISI)", "place": "", "details": "", "url": "" },
+        { "_id": "exp-infosys", "period": "2007 - 2008", "title": "Ingénieur de développement de projet", "org": "Société Info-Système", "place": "", "details": "", "url": "" }
+      ]
+    },
+    {
+      "id": "formation",
+      "type": "entries",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "Formation",
+      "eyebrow": "Diplômes",
+      "title": "Formation",
+      "intro": "",
+      "layout": "timeline",
+      "items": [
+        {
+          "_id": "edu-phd",
+          "period": "Février 2017",
+          "title": "Doctorat en informatique",
+          "org": "Faculté des Sciences de Tunis",
+          "place": "",
+          "details": "Thèse : *Identification et reconnaissance des actions humaines dans les vidéos par les formes, les silhouettes et les moments*\nLaboratoire d'accueil : LIMTIC, Institut Supérieur d'Informatique\nEncadrant : Pr Ezzeddine Zagrouba\nMention : Très honorable",
+          "url": ""
+        },
+        {
+          "_id": "edu-master",
+          "period": "Septembre 2009",
+          "title": "Mastère de recherche en génie logiciel",
+          "org": "Institut Supérieur d'Informatique (ISI) et Institut National des Sciences et Techniques Appliquées de Tunis (INSAT)",
+          "place": "",
+          "details": "Spécialité : Systèmes intelligents en imagerie et vision artificielle\nEncadrant : Pr Ezzeddine Zagrouba\nMention : Très bien",
+          "url": ""
+        },
+        {
+          "_id": "edu-ing",
+          "period": "Juillet 2007",
+          "title": "Diplôme national d'ingénieur en informatique",
+          "org": "Institut Supérieur d'Informatique de Tunis",
+          "place": "",
+          "details": "Encadrant : M. Hatem Ben Sta\nMention : Bien",
+          "url": ""
+        },
+        { "_id": "edu-dut", "period": "Juillet 2004", "title": "Diplôme universitaire de technologie", "org": "Institut Supérieur d'Informatique de Tunis", "place": "", "details": "Mention : Bien", "url": "" },
+        { "_id": "edu-bac", "period": "Juillet 2001", "title": "Baccalauréat, spécialité mathématiques", "org": "", "place": "", "details": "", "url": "" }
+      ]
+    },
+    {
+      "id": "rencontres",
+      "type": "entries",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "Conférences",
+      "eyebrow": "Communauté scientifique",
+      "title": "Conférences et rencontres scientifiques",
+      "intro": "",
+      "layout": "list",
+      "items": [
+        { "_id": "ev-cups17", "period": "22-25 mai 2017", "title": "CUPS'17", "org": "Computer Science University of Tunis El Manar PhD Symposium", "place": "ENIT", "details": "", "url": "" },
+        { "_id": "ev-aiccsa16", "period": "du 29 novembre au 2 décembre 2016", "title": "AICCSA'16", "org": "International Conference of Computer Systems and Applications", "place": "Agadir, Maroc", "details": "", "url": "" },
+        { "_id": "ev-riadi13", "period": "1-2 février 2013", "title": "Journées RIADI'13", "org": "", "place": "Hôtel Le Belvédère, Tunis", "details": "", "url": "" },
+        { "_id": "ev-intech12", "period": "18-20 septembre 2012", "title": "INTECH'12", "org": "2nd International Conference on Innovative Computing Technology", "place": "Casablanca, Maroc", "details": "Présentation d'une communication.", "url": "" },
+        { "_id": "ev-symp12", "period": "du 30 mai au 2 juin 2012", "title": "1er symposium de recherche à la Mannouba", "org": "ISSAM-Mannouba", "place": "", "details": "Présentation d'un poster et d'une démonstration sur les travaux de thèse.", "url": "" },
+        { "_id": "ev-phares12", "period": "Février 2012", "title": "PHARES'2012", "org": "Cinquième édition de PHARES, organisée par l'Association de Recherche Tunisienne des Sciences pour l'Image (Arts-Pi)", "place": "Sidi Dhrif, Tunisie", "details": "", "url": "" },
+        { "_id": "ev-sitis11", "period": "du 28 novembre au 1er décembre 2011", "title": "SITIS'11", "org": "7th International Conference on Signal Image Technology & Internet-Based Systems", "place": "Dijon, France", "details": "Présentation d'une communication.", "url": "" },
+        { "_id": "ev-wia", "period": "9-11 novembre 2008", "title": "WIA'09", "org": "Workshop en Informatique et Applications", "place": "Tozeur, Tunisie", "details": "Présentation d'une communication au 2e Workshop en Informatique et Applications (WIA'08).", "url": "" }
+      ]
+    },
+    {
+      "id": "responsabilites",
+      "type": "entries",
+      "visible": true,
+      "inNav": false,
+      "navLabel": "Responsabilités",
+      "eyebrow": "",
+      "title": "Responsabilités pédagogiques",
+      "intro": "",
+      "layout": "list",
+      "items": [
+        { "_id": "resp-isi", "period": "2019-2020 et 2020-2021", "title": "Coordinatrice de la section L1 CS", "org": "Institut Supérieur d'Informatique (ISI)", "place": "", "details": "", "url": "" },
+        { "_id": "resp-isefc", "period": "2016-2017", "title": "Coordinatrice de la section L1 Informatique", "org": "ISEFC", "place": "", "details": "", "url": "" },
+        {
+          "_id": "resp-issatk",
+          "period": "2012-2013",
+          "title": "Responsable du cours de systèmes d'exploitation, du cours de bases de données et des TP d'atelier informatique",
+          "org": "ISSATK",
+          "place": "",
+          "details": "1re année STIC, EEA et électromécanique",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "sejours",
+      "type": "entries",
+      "visible": true,
+      "inNav": false,
+      "navLabel": "Séjours",
+      "eyebrow": "",
+      "title": "Séjours de recherche",
+      "intro": "",
+      "layout": "list",
+      "items": [
+        {
+          "_id": "stay-greyc",
+          "period": "2010 - 2014",
+          "title": "Laboratoire GREYC",
+          "org": "Collaboration dans le cadre des travaux de thèse",
+          "place": "Caen, France",
+          "details": "Séjours de trois mois chaque année.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "formations-pedagogiques",
+      "type": "entries",
+      "visible": true,
+      "inNav": false,
+      "navLabel": "Formations",
+      "eyebrow": "",
+      "title": "Formations pédagogiques",
+      "intro": "Formations pour les nouveaux assistants et maîtres assistants, Université de Kairouan (2013).",
+      "layout": "list",
+      "items": [
+        { "_id": "train-1", "period": "2013", "title": "Préparer son 1er cours : de la préparation à la présentation", "org": "Université de Kairouan", "place": "", "details": "", "url": "" },
+        { "_id": "train-2", "period": "2013", "title": "Animer une séance de TD ou de TP", "org": "Université de Kairouan", "place": "", "details": "", "url": "" },
+        { "_id": "train-3", "period": "2013", "title": "Communiquer efficacement son cours : les techniques de la communication orale", "org": "Université de Kairouan", "place": "", "details": "", "url": "" }
+      ]
+    },
+    {
+      "id": "competences",
+      "type": "skills",
+      "visible": true,
+      "inNav": false,
+      "navLabel": "Compétences",
+      "eyebrow": "",
+      "title": "Compétences",
+      "intro": "",
+      "groups": [
+        {
+          "_id": "skills-research",
+          "title": "Recherche",
+          "items": [
+            "Vision par ordinateur",
+            "Reconnaissance d'actions humaines",
+            "Segmentation de vidéos",
+            "Descripteurs de forme et moments orthogonaux",
+            "Classification (SVM, sac de mots)",
+            "Annotation sémantique et ontologies",
+            "Imagerie médicale (DICOM SR)"
+          ]
+        },
+        {
+          "_id": "skills-teaching",
+          "title": "Enseignement",
+          "items": [
+            "Programmation Python",
+            "Programmation orientée objet",
+            "Programmation systèmes et réseaux",
+            "Systèmes d'exploitation",
+            "Bases de données",
+            "Développement web avancé",
+            "Interface homme-machine",
+            "Multimédia",
+            "Systèmes logiques"
+          ]
+        },
+        { "_id": "skills-pedago", "title": "Pédagogie", "items": ["Coordination de section", "Responsabilité de cours", "Cours, TD et TP"] }
+      ]
+    },
+    {
+      "id": "langues",
+      "type": "languages",
+      "visible": true,
+      "inNav": false,
+      "navLabel": "Langues",
+      "eyebrow": "",
+      "title": "Langues",
+      "intro": "",
+      "items": [
+        { "_id": "lang-ar", "name": "Arabe", "level": "Langue maternelle" },
+        { "_id": "lang-fr", "name": "Français", "level": "Très bien (lu et écrit)" },
+        { "_id": "lang-en", "name": "Anglais", "level": "Bien (lu et écrit)" }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "visible": true,
+      "inNav": true,
+      "navLabel": "Contact",
+      "eyebrow": "Échanger",
+      "title": "Contact",
+      "intro": "",
+      "body": "Pour toute question sur mes enseignements, mes travaux de recherche ou une collaboration, vous pouvez m'écrire.",
+      "showEmail": true,
+      "showForm": true,
+      "showLinks": true
+    }
+  ]
+}
